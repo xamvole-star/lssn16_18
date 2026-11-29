@@ -1,0 +1,17 @@
+{
+  "base": {
+    "project": "lssn16_18",
+    "environment": "Jenkins",
+    "comment": "Автоматизированное тестирование",
+    "language": "ru",
+    "messenger": "telegram",
+    "allureFolder": "allure-report/",
+    "allureResultsFolder": "allure-results/",
+    "enableChart": true,
+    "darkMode": true
+  },
+  "telegram": {
+    "token": "",
+    "chat": ""
+  }
+}
