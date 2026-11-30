@@ -3,11 +3,21 @@
     "project": "lssn16_18",
     "environment": "Jenkins",
     "comment": "Автоматизированное тестирование",
+    "reportLink": "http://localhost:8080/job/test-01/lastBuild/allure/",
     "language": "ru",
     "allureFolder": "allure-report/",
     "allureResultsFolder": "allure-results/",
     "enableChart": true,
-    "darkMode": true
+    "darkMode": false,
+    "enableSuitesPublishing": true,
+    "chart": {
+      "mode": "collage",
+      "panels": [
+        ["pie"]
+      ],
+      "width": 700,
+      "height": 500
+    }
   },
   "telegram": {
     "token": "",
