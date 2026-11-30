@@ -14,7 +14,8 @@ public class JavaFaker extends TestBase {
 
         String userName = fakerRu.name().firstName();
         String userEmail = fakerEn.internet().emailAddress();
-        String userNumber = fakerRu.phoneNumber().phoneNumber().replaceAll("\\D", "");
+        //String userNumber = fakerRu.phoneNumber().phoneNumber().replaceAll("\\D", "");
+        String userNumber = fakerRu.number().digits(10);
         String userLastName = fakerRu.name().lastName();
         String address = fakerEn.address().fullAddress();
 
